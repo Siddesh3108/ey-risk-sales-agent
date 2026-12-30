@@ -1,0 +1,31 @@
+{
+  "template_version": "1.0.0",
+  "default_entity_label": "Company A",
+  "thresholds": {
+    "materiality_pct_of_sales": 0.05,
+    "top3_customer_concentration_high": 0.45,
+    "top3_customer_concentration_med": 0.3,
+    "cutoff_last_7d_high": 0.3,
+    "cutoff_last_7d_med": 0.2,
+    "discount_leakage_high": 0.15,
+    "discount_leakage_med": 0.08,
+    "refund_rate_high": 0.08,
+    "refund_rate_med": 0.04,
+    "duplicate_rate_high": 0.01,
+    "outlier_z_threshold": 3.0,
+    "confidence_review_cutoff": 0.7
+  },
+  "email_template": {
+    "subject": "[Draft] Sales Risk & Revenue Assurance Update \u2014 {entity_label} ({period})",
+    "greeting": "Hi Team,",
+    "closing": "Best regards,\nRisk & Revenue Assurance Team"
+  },
+  "sections": [
+    "executive_summary",
+    "kpi_cards",
+    "risk_judgement_table",
+    "top_findings",
+    "exception_pack",
+    "audit_lineage"
+  ]
+}
